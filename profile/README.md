@@ -13,21 +13,21 @@ apps and web pages that go with them. Built with the help of Claude, and free to
 > and the weather are doing, and more fun sailing. If FairSeas and the primary instruments disagree, trust the primary
 > instruments, your own eyes and good seamanship.
 
-## Try it now
+## Check it out
 
-These run in the browser, with nothing to install.
+See every display screen, or open the apps in your browser with nothing to install.
 
 | Open | What it does |
 |---|---|
+| **[Displays](https://github.com/FairSeas/FairSeas/blob/main/displays/GUIDE.md)** | Wind, depth, anchor watch, engines, weather and more on a 4" touch display |
 | **[Weather app](https://fairseas.github.io/FairSeas/weather-app/)** | Forecast, sea state and tides for phone and tablet |
 | **[Track Viewer](https://fairseas.github.io/FairSeas/track-viewer/)** | Shows GPX tracks on a map, keeps a logbook and counts sea service days |
-| **[Marine Display Catalog](https://fairseas.github.io/marine-display-catalog/)** | Screen designs with prompts to make your own version |
 
 ## Build it yourself
 
 | Guide | What you get |
 |---|---|
-| [Displays](https://github.com/FairSeas/FairSeas/blob/main/displays/GUIDE.md) | Wind, depth, anchor watch, engines, weather and more on a 4" touch display |
+| [Marine Display Catalog](https://fairseas.github.io/marine-display-catalog/) | Screen designs with prompts to make your own version |
 | [Engine box](https://github.com/FairSeas/FairSeas/tree/main/engine-box) | Engine-room temperatures, motion and vibration |
 | [GPS box](https://github.com/FairSeas/FairSeas/tree/main/gps-box) | A second GPS with compass, heel and pitch. A low-power option at anchor |
 | [Weather station](https://github.com/FairSeas/FairSeas/blob/main/signalk-plugins/README.md#weather-station) | Wind, rain and air pressure, also with the boat's instruments off |
