@@ -3,7 +3,7 @@
 Homemade instruments for a cruising sailboat: touch displays, an engine-room sensor box, a GPS and compass box, and the
 apps and web pages that go with them. Built with the help of Claude, and free to use, change and share.
 
-<img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/combo-normal.png" width="230" alt="Wind, speed and depth on a display"> <img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/anchor-day.png" width="230" alt="Anchor screen in day colors"> <img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/engines-normal.png" width="230" alt="Engines screen">
+<img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/combo-normal.png" width="32%" alt="Wind, speed and depth on a display"> <img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/anchor-day.png" width="32%" alt="Anchor screen in day colors"> <img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/displays/screens/engines-normal.png" width="32%" alt="Engines screen">
 
 > **A supplement, not a replacement.** None of this is intended to replace the boat's primary instruments, and it is
 > designed not to interfere with them: FairSeas listens to the boat's data and sends nothing back to its network. The
