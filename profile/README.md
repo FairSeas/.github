@@ -1,10 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FairSeas/FairSeas/main/brand/fairseas-logo-normal.png">
-  <img src="https://raw.githubusercontent.com/FairSeas/FairSeas/main/brand/fairseas-logo-day.png" height="72" alt="FairSeas">
-</picture>
-
-*Fair winds and following seas.*
-
 # Welcome to FairSeas
 
 Homemade instruments for a cruising sailboat: touch displays, an engine-room sensor box, a GPS and compass box, and the
